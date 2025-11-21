@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atul Sharma - Portfolio Card</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(180deg, #0b102b, #0f1636, #121a3d);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+        }
+
+        .card {
+            width: 380px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 22px;
+            padding: 25px;
+            display: flex;
+            gap: 20px;
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 8px 28px rgba(0,0,0,0.45);
+        }
+
+        .avatar {
+            width: 75px;
+            height: 75px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            font-weight: 600;
+            color: #dfe3ff;
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 23px;
+            font-weight: 600;
+        }
+
+        .role {
+            font-size: 15px;
+            font-weight: 500;
+            color: #00c2ff;
+            margin-top: 4px;
+        }
+
+        .desc {
+            font-size: 14px;
+            line-height: 1.5;
+            margin-top: 10px;
+            color: #d0d2e0;
+        }
+
+        .btn {
+            margin-top: 15px;
+            display: inline-block;
+            padding: 12px 25px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 14px;
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .btn:hover {
+            background: rgba(255,255,255,0.22);
+        }
+
+        .btn + .btn {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="avatar">AS</div>
+
+        <div class="details">
+            <h2>Atul Sharma</h2>
+            <div class="role">Game Developer</div>
+            <div class="desc">
+                Developed a 2.5D space shooter game featuring enemy AI, power-ups, physics-based collisions, and an adaptive difficulty system with smooth gameplay at 60 FPS.
+            </div>
+
+            <a class="btn" href="https://www.linkedin.com/in/atul-sharma-54b3a921b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+            <a class="btn" href="https://github.com/243Atul" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+</body>
+</html>
